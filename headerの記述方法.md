@@ -1,1 +1,71 @@
 このページではheaderセクションの記述方法について説明します．
+
+```json
+{
+    "header": {
+        "version": "0.1.0",
+        "time_signature": [
+            {
+                "at": "1:1/1",
+                "value": "4/4"
+            }
+        ],
+        "tempo": [
+            {
+                "at": "1:1/1",
+                "value": 120
+            }
+        ],
+        "stage_start_at": 0,
+        "stage_end_at": 105,
+        "music": {
+            "path": "music.wav",
+            "volume": 0.5,
+            "play_start_at": 0.0
+        },
+        "high_speed": 1.0,
+        "designers": [
+            {
+                "title": "Notes Designer",
+                "name": "aaa"
+            },
+            {
+                "title": "Cource Line Designer",
+                "name": "bbb"
+            }
+        ]
+    }
+}
+```
+
+## version
+この譜面データが作られたときのアプリのバージョン
+
+## time_signature
+拍子情報
+
+## tempo
+テンポ情報
+
+## stage_start_at [オプション]
+ステージの開始タイミング．秒指定
+
+## stage_end_at [オプション]
+ステージの終了タイミング．秒指定
+
+## music
+曲に関する情報
+### path
+音楽ファイルへのパス
+
+### volume
+音量
+
+### play_start_at [オプション]
+曲の再生開始タイミング．秒指定
+
+## high_speed
+曲のテンポに対するアバターの相対的な速度
+
+## designers [オプション]
+譜面制作者とか書けます
