@@ -1,1 +1,1 @@
-Welcome to the GCSimulator.App wiki!
+GCSimulatorの譜面データフォーマットとかを説明しています．
