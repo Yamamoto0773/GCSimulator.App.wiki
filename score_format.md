@@ -1,3 +1,5 @@
+# 譜面データのフォーマット
+
 譜面データのフォーマットのルートページです．このページでは，譜面データの基本的な構成について説明します．
 
 # 譜面データのフォーマット
@@ -29,8 +31,8 @@
 
 
 # 各セクションの記述方法
-[headerの記述方法](headerの記述方法)\
-[targetの記述方法](targetの記述方法)\
-[course_lineの記述方法](course_lineの記述方法)\
-[cameraの記述方法](cameraの記述方法)
+[headerセクションの記述方法](header_format)\
+[targetセクションの記述方法](target_format)\
+[course_lineセクションの記述方法](course_line_format)\
+[cameraセクションの記述方法](camera_format)
 
