@@ -22,7 +22,7 @@
         "music": {
             "path": "music.wav",
             "volume": 0.5,
-            "play_start_at": 0.0
+            "play_start_delay": 0.225
         },
         "high_speed": 1.0,
         "designers": [
@@ -64,8 +64,9 @@
 ### volume
 音量
 
-### play_start_at [オプション]
-曲の再生開始タイミング．秒指定
+### play_start_delay [オプション]
+曲の再生開始のオフセット．秒指定．
+0.5とすると，ステージの時間が0.5秒になったときに再生開始されます．
 
 ## high_speed
 曲のテンポに対するアバターの相対的な速度

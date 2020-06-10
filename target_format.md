@@ -8,6 +8,27 @@
 ## midiファイルからターゲット配置を生成する
 [解説ページ](gen_notes_from_midi)
 
+## ターゲット記述のオプション
+ターゲット記述に関する設定ができます．
+```json
+{
+    "target": {
+        "reader_settings": {
+            "use_hit2_in_animation": true,
+            "permit_free_direction_in_slide_animation": false
+        },
+    }
+}
+```
+### use_hit2_in_animation
+移動アニメーションをつけたHITターゲットを自動でHIT2として扱うかの設定．デフォルトはtrue
+
+### permit_free_direction_in_slide_animation
+Slideの方向と関係ない方向から飛来させたいときに使うオプション．デフォルトはfalse．
+
+ちなみに本家はSlideの方向とコース外からやって来る方向を一致させています．
+
+
 ## ターゲット配置のフォーマット
 以下のように，notesの中に時系列に書いていきます．
 ```json

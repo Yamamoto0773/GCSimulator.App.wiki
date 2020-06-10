@@ -88,7 +88,7 @@ Finder上で，GCSimulator.appを右クリックし，"パッケージの内容�
 ```json
 {
     "header": {
-        "version": "0.1.1",
+        "version": "0.1.3",
         "time_signature": [
             {
                 "at": "1:1/1",
@@ -106,7 +106,7 @@ Finder上で，GCSimulator.appを右クリックし，"パッケージの内容�
         "music": {
             "path": "music.wav",
             "volume": 0.5,
-            "play_start_at": 0.0
+            "play_start_delay": 0.0
         },
         "high_speed": 1.0,
         "designers": [
