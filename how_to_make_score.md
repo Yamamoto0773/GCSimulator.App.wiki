@@ -88,7 +88,7 @@ Finder上で，GCSimulator.appを右クリックし，"パッケージの内容�
 ```json
 {
     "header": {
-        "version": "0.1.3",
+        "version": "0.1.4",
         "time_signature": [
             {
                 "at": "1:1/1",
@@ -130,7 +130,7 @@ Finder上で，GCSimulator.appを右クリックし，"パッケージの内容�
             },
             {
                 "type": "critical",
-                "color": "rgb(0, 0, 1)"
+                "color": "rgb(0, 0.5, 1)"
             },
             {
                 "type": "hold",
@@ -163,14 +163,16 @@ Finder上で，GCSimulator.appを右クリックし，"パッケージの内容�
         ],
         "notes": [
             {
-                "type": "hit",
-                "at": "2"
+                "at": "2",
+                "type": "hit"
             }
         ],
-        "animations": [            
+        "animations": [
         ]
     },
-    "course_line": {      
+    "course_line": {
+        "forward_color": "rgb(0,1,1)",
+        "backward_color": "rgb(1,1,1)",
         "waypoints": [
             {
                 "type": "linear",
@@ -182,6 +184,13 @@ Finder上で，GCSimulator.appを右クリックし，"パッケージの内容�
                 "start_at": "200",
                 "direction": "vec(0, 0, 1)"
             }
+        ],
+        "cullings": [
+            {
+                "since": "1",
+                "forward_length": "4/1",
+                "backward_length": "4/1"
+            }
         ]
     },
     "camera": {
@@ -189,7 +198,7 @@ Finder上で，GCSimulator.appを右クリックし，"パッケージの内容�
             "position_keys": [
                 {
                     "parent": "avatar",
-                    "position": "sph(-140, -30, 5)",
+                    "position": "sph(-160, -30, 5)",
                     "follow": true
                 },
                 {
@@ -209,6 +218,7 @@ Finder上で，GCSimulator.appを右クリックし，"パッケージの内容�
         }
     }
 }
+
 ```
 
 </div></details>

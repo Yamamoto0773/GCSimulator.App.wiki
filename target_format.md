@@ -15,6 +15,7 @@
     "target": {
         "reader_settings": {
             "use_hit2_in_animation": true,
+            "force_apply_hit2_color_to_animated_hit": false,
             "permit_free_direction_in_slide_animation": false
         },
     }
@@ -22,6 +23,9 @@
 ```
 ### use_hit2_in_animation
 移動アニメーションをつけたHITターゲットを自動でHIT2として扱うかの設定．デフォルトはtrue
+
+### force_apply_hit2_color_to_animated_hit
+`use_hit2_in_animation`で見た目をHIT2にした後に，色もHIT2と同じものを使うかの設定．デフォルトはfalse
 
 ### permit_free_direction_in_slide_animation
 Slideの方向と関係ない方向から飛来させたいときに使うオプション．デフォルトはfalse．
@@ -84,11 +88,14 @@ Slideの方向と関係ない方向から飛来させたいときに使うオプ
 |  down  |  270  |
 |  down_right  |  315  |
 
-加えて，同じ方向のdualslideのように微妙に角度をずらしたいときは以下のキーワードが使用できます
+加えて，同じ方向のdualslideのように微妙に角度をずらしたいときは以下のキーワードが使用できます．\
+lcw, lccwは斜めdualslude用の角度幅です．
 |キーワード|degrees|
 | ---- | ---- |
-|cw|-7|
-|ccw|+7|
+|lcw|-6|
+|lccw|+6|
+|cw|-10|
+|ccw|+10|
 
 使うときは"up_left_cw"のように，アンダーラインで区切って指定します．
 
