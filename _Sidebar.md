@@ -8,4 +8,6 @@
         - [midiファイルからターゲット配置の生成](gen_notes_from_midi)
         - [ターゲットの移動アニメーション](target_animation)        
     - [course_lineの記述方法](course_line_format)
+        - [表示区間の制御](course_line_culling)
+        - [色の変更](course_line_color)
     - [cameraの記述方法](camera_format)
