@@ -50,7 +50,7 @@ ver0.1.0では，以下の形状をサポートしています．
 
 ## 全ての形状に共通のキーワード
 ### type
-線の形状．line, arc, polygon, arc_spiral, arc_polygon, sin_wave, triangle_wave, square_waveのいずれか
+線の形状．line, arc, polygon, arc_spiral, polygon_spiral, sin_wave, triangle_wave, square_waveのいずれか
 
 ### start_at
 線の始点のタイミング．ターゲットのタイミングと同じように指定します．
