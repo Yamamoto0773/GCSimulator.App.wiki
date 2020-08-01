@@ -88,10 +88,10 @@ Finder上で，GCSimulator.appを右クリックし，"パッケージの内容�
 ```json
 {
     "header": {
-        "version": "0.1.4",
+        "version": "0.1.6",
         "time_signature": [
             {
-                "at": "1:1/1",
+                "at": "1",
                 "value": "4/4"
             }
         ],
