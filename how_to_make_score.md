@@ -158,7 +158,7 @@ Finder上で，GCSimulator.appを右クリックし，"パッケージの内容�
             },
             {
                 "type": "slidehold",
-                "color": "rgb(1, 0, 1)"
+                "color": "rgb(0.75, 0, 1)"
             }
         ],
         "notes": [
