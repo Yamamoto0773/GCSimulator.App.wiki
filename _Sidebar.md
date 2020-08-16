@@ -2,6 +2,7 @@
 - [アプリの使い方](how_to_use)
 - [譜面データの作り方](how_to_make_score)
 - [譜面データのフォーマット](score_format)
+    - [譜面データのキーワード一覧](keyword)
     - [headerの記述方法](header_format)
     - [targetの記述方法](target_format)
         - [ターゲットの一括設定](target_settings)

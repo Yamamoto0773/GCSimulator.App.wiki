@@ -203,7 +203,7 @@ pan,tilt,rollをAttitudeで一括で指定.
 ```
 
 ### forward
-カメラの前方向．VectorかSphericalで指定．
+カメラの前方向．[Vector](keyword#Vector)かSphericalで指定．
 省略した場合は，`vec(0,0,1)`になります．
 
 ### upward

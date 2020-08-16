@@ -20,11 +20,11 @@
         "type_settings": [
             {
                 "type": "hit",
-                "color": "rgb(1, 1, 1)"
+                "color": "rgbf(1, 1, 1)"
             },
             {
                 "type": "critical",
-                "color": "rgb(0, 0, 1)"
+                "color": "rgbf(0, 0, 1)"
             }
         ]
     }
@@ -44,20 +44,21 @@
 ```json
 {
     "target": {
-        "ranged_overwrites": [
+        "ranged_settings": [
             {
                 "since": "1",
                 "until": "9:2/4",
                 "animation": {
                     "direction": "up"
                 },
-                "color": "rgb(0, 1, 0)"
+                "color": "rgbf(0, 1, 0)"
             },
             {
                 "since": "10",
                 "until": "12",
-                "color": "rgb(0, 1, 0)",
-                "appear_at": "-1s"
+                "color": "rgbf(0, 1, 0)",
+                "appear_at": "-4/8",
+                "animation_of": "hoge"
             }
         ],
     }
@@ -70,14 +71,19 @@
 ### until
 終了タイミング
 
+### animation_of
+target.animations内に記述したアニメーションの名前
 
-## 設定が適用される順番
 
-以下の順番で設定が上書きされます．
 
-1. common_settings
+## 設定の優先順位
+優先順位の高い順に
+
+1. notesの要素に書いた設定
+1. ranged_settings
 1. type_settings
-1. noteの要素に書いた設定
-1. ranged_overwrites
+1. common_settings
+
+
 
 
