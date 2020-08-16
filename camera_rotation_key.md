@@ -3,6 +3,8 @@
 # カメラの姿勢制御
 camera.animation.position_keysの中に書いていきます．
 
+コードが長くなりがちなので，別ファイルに記述することをおすすめします．
+
 ```json
 {
     "camera": {

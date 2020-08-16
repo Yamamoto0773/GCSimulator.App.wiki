@@ -11,4 +11,5 @@
     - [course_lineの記述方法](course_line_format)
         - [表示区間の制御](course_line_culling)
         - [色の変更](course_line_color)
+        - [形状](course_line_waypoints)
     - [cameraの記述方法](camera_format)
