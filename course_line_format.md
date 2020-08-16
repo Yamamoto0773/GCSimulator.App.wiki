@@ -54,7 +54,7 @@ ver0.2.0では，以下の形状をサポートしています．
 線の形状．line, arc, polygon, arc_spiral, polygon_spiral, sin_wave, triangle_wave, square_waveのいずれか
 
 ### start_at
-線の始点のタイミング．ScorePositionか，`+ 1/4`のように相対指定も可能．
+線の始点のタイミング．[ScorePosition](keyword#ScorePosition)か，`+ 1/4`のように相対指定も可能．
 
 ## 直線以外の形状に共通のキーワード
 ### end_direction [オプション]
@@ -74,7 +74,7 @@ ver0.2.0では，以下の形状をサポートしています．
 }
 ```
 ### direction
-線の方向．VectorかSphericalで指定
+線の方向．[Vector](keyword#Vector)か[Spherical](keyword#Spherical)で指定
 
 # 円弧
 ```json
@@ -90,7 +90,7 @@ ver0.2.0では，以下の形状をサポートしています．
 ![](images/polygon_axis.png)
 
 ### axis
-円の軸．VectorかSphericalで指定．省略すると"vec(0,1,0)"が適用されます．
+円の軸．[Vector](keyword#Vector)か[Spherical](keyword#Spherical)で指定．省略すると"vec(0,1,0)"が適用されます．
 
 ### start_angle [オプション]
 始点の角度．省略すると0が適用されます．
@@ -98,7 +98,7 @@ ver0.2.0では，以下の形状をサポートしています．
 ### 終了条件
 以下のキーワードのうち，2つが必要です
 ### end_at 
-終点のタイミング．ScorePositionか+Fractionで指定．
+終点のタイミング．[ScorePosition](keyword#ScorePosition)か+[Fraction](keyword#Fraction)で指定．
 ### end_angle
 終点の角度
 ### angle_diff [end_angleが指定されていない場合に利用可能]
@@ -119,7 +119,7 @@ ver0.2.0では，以下の形状をサポートしています．
 }
 ```
 ### axis
-多角形の軸．VectorかSphericalで指定．
+多角形の軸．[Vector](keyword#Vector)か[Spherical](keyword#Spherical)で指定．
 
 ### vertex
 頂点数．省略すると4が適用されます．
@@ -135,7 +135,7 @@ radius, end_angle, end_at, side_intervalのうち，2つが必要です．
 終点の角度．start_angleとend_angleの差が多角形の頂点で表現できない角度の場合，切り捨てられます．\
 たとえば，四角形で400度を指定すると，内部的に360度として扱われます．
 ### end_at
-終点のタイミング．ScorePositionか+Fractionで指定．
+終点のタイミング．[ScorePosition](keyword#ScorePosition)か+[Fraction](keyword#Fraction)で指定．
 ### side_interval [end_angleが指定されている かつ end_atが指定されていない場合に利用可能]
 1辺の時間的長さ．"1/4"とすると，アバターが1辺あたり4分音符1つ分の間隔で進む．
 
@@ -190,17 +190,17 @@ sin(t) [0 <= t <= π/2] の軌跡にかかる時間．分数で指定．\
 sin(π/2) と π/2の長さの比．大きいほど縦に長い波形になる．省略すると1.0が適用される．
 
 ### forward
-波形が進む方向．一般的な2次元のグラフの右方向に相当．VectorかSphericalで指定．省略すると，vec(0,0,1)が適用される．
+波形が進む方向．一般的な2次元のグラフの右方向に相当．[Vector](keyword#Vector)か[Spherical](keyword#Spherical)で指定．省略すると，vec(0,0,1)が適用される．
 
 ### up
-波形の上方向．一般的な2次元のグラフの上方向に相当．VectorかSphericalで指定．省略すると，vec(0,1,0)が適用される．
+波形の上方向．一般的な2次元のグラフの上方向に相当．[Vector](keyword#Vector)か[Spherical](keyword#Spherical)で指定．省略すると，vec(0,1,0)が適用される．
 
 ### 終了条件
 次の2つのキーワードのうち，1つが必要です．
 ### end_angle
 終点の角度．90度刻み
 ### end_at
-終点のタイミング．ScorePositionか+Fractionで指定．
+終点のタイミング．[ScorePosition](keyword#ScorePosition)か+[Fraction](keyword#Fraction)で指定．
 
 # triangle波
 sin波と同じ
@@ -239,12 +239,12 @@ sin波と同じ
 ### width
 周期の1/2．分数で指定．省略すると"1/4"が適用されます．
 ### forward
-波形の進行方向．一般的な2次元のグラフの右方向に相当．VectorかSphericalで指定．省略すると，vec(0,0,1)が適用される．
+波形の進行方向．一般的な2次元のグラフの右方向に相当．[Vector](keyword#Vector)か[Spherical](keyword#Spherical)で指定．省略すると，vec(0,0,1)が適用される．
 ### up
-波形の上方向．一般的な2次元のグラフの上方向に相当．VectorかSphericalで指定．省略すると，vec(0,1,0)が適用される．
+波形の上方向．一般的な2次元のグラフの上方向に相当．[Vector](keyword#Vector)か[Spherical](keyword#Spherical)で指定．省略すると，vec(0,1,0)が適用される．
 ### 終了条件
 以下の2つキーワードのうち，1つが必要
 ### end_vertex
 終点の頂点番号
 ### end_at
-終点のタイミング．ScorePositionか+Fractionで指定．
+終点のタイミング．[ScorePosition](keyword#ScorePosition)か+[Fraction](keyword#Fraction)で指定．

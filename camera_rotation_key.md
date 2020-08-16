@@ -49,7 +49,7 @@ camera.animation.position_keysの中に書いていきます．
 
 ## 相対指定
 ### look_at
-基準となるカメラの注視点．VectorかSphericalで位置を指定するか，avatarキーワードが使えます．\
+基準となるカメラの注視点．[Vector](keyword#Vector)か[Spherical](keyword#Spherical)で位置を指定するか，avatarキーワードが使えます．\
 `avatar`にすると，avatarが画面の中央に収まるようにカメラを回転します．\
 具体的な位置を書くと，その位置が画面の中央に収まるようにカメラを回転します．
 
@@ -76,14 +76,14 @@ camera.animation.position_keysの中に書いていきます．
 ```
 
 ### at
-ScorePositionで指定．
+[ScorePosition](keyword#ScorePosition)で指定．
 このキーのタイミング
 
 ### rel_rot
 [rel_rotの解説](#rel_rotの解説)
 
 ### keep_until [option] 
-ScorePositionで指定．
+[ScorePosition](keyword#ScorePosition)で指定．
 今のカメラワークを指定タイミングまで維持する．
 
 
@@ -108,7 +108,7 @@ ScorePositionで指定．
 [rel_rotの解説](#rel_rotの解説)
 
 ### keep_until [option]
-ScorePosition で指定．
+[ScorePosition](keyword#ScorePosition) で指定．
 今のカメラワークを指定タイミングまで維持する．
 
 
@@ -139,7 +139,7 @@ ScorePosition で指定．
 [rel_rotの解説](#rel_rotの解説)
 
 ### keep_until [option]
-ScorePosition で指定．
+[ScorePosition](keyword#ScorePosition) で指定．
 今のカメラワークを指定タイミングまで維持する．
 
 
@@ -163,7 +163,7 @@ ScorePosition で指定．
 
 ## 相対指定
 ### look_at
-基準となる注視点．VectorかSphericalで位置を指定するか，avatarキーワードが使えます．
+基準となる注視点．[Vector](keyword#Vector)か[Spherical](keyword#Spherical)で位置を指定するか，avatarキーワードが使えます．
 
 ### rel_rot
 look_atした後に，追加で行う回転．
@@ -189,7 +189,7 @@ look_atした後に追加で行う回転を表現します．注視点を画面�
 }
 ```
 ### rotation
-pan,tilt,rollをAttitudeで一括で指定.
+pan,tilt,rollを[Attitude](keyword#Attitude)で一括で指定.
 
 
 ## 2つの方向ベクトルで指定
@@ -203,11 +203,11 @@ pan,tilt,rollをAttitudeで一括で指定.
 ```
 
 ### forward
-カメラの前方向．[Vector](keyword#Vector)かSphericalで指定．
+カメラの前方向．[Vector](keyword#Vector)か[Spherical](keyword#Spherical)で指定．
 省略した場合は，`vec(0,0,1)`になります．
 
 ### upward
-カメラの上方向．VectorかSphericalで指定．
+カメラの上方向．[Vector](keyword#Vector)か[Spherical](keyword#Spherical)で指定．
 省略した場合は，`vec(0,1,0)`になります．
 
 ## pan,tilt,rollを個別で指定

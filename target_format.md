@@ -73,12 +73,12 @@ Slideの方向と関係ない方向から飛来させたいときに使うオプ
 ### type
 ノーツの種類．hit,hit2,critical,hold,slide,scratch,beat,dualhold,slidehold,dualslide,adlibのいずれか
 ### at
-タイミング．ScorePositionか，+Fractionで相対指定で記述\
+タイミング．[ScorePosition](keyword#ScorePosition)か，+[Fraction](keyword#Fraction)で相対指定で記述\
 "10:3/4"とすると，10小節目の4分音符3個目みたいな意味になります．
 
 ### end_at
 [ロングターゲットのみ]\
-終点のタイミング．ScorePositionか，+Fractionで記述
+終点のタイミング．[ScorePosition](keyword#ScorePosition)か，+[Fraction](keyword#Fraction)で記述
 ### direction
 [スライド系ターゲットのみ]\
 スライドの方向．0〜360の範囲でdegreesで指定したり，upみたいな表記も使えます．使えるキーワードとその対応は以下の通り．
@@ -109,11 +109,11 @@ lcw, lccwは斜めdualslude用の角度幅です．
 もう片方のスライドの向き
 
 ### color [オプション]
-ノーツの色．Colorで指定．
+ノーツの色．[Color](keyword#Color)で指定．
 
 ### appear_at [オプション]
 ターゲットの出現タイミング．
-秒かScorePosition，相対指定か絶対指定で記述．
+秒か[ScorePosition](keyword#ScorePosition)，相対指定か絶対指定で記述．
 
 例\
 `-5s` -> 5秒前に出現\

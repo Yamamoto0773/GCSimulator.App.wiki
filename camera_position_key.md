@@ -47,14 +47,14 @@
 
 ## 相対指定
 ### origin
-基準となる位置．VectorかSphericalで位置を指定するか，avatarキーワードが使えます．
+基準となる位置．[Vector](keyword#Vector)か[Spherical](keyword#Spherical)で位置を指定するか，avatarキーワードが使えます．
 
 ### rel_pos
-originからの相対的な位置．VectorかSphericalで記述．
+originからの相対的な位置．[Vector](keyword#Vector)か[Spherical](keyword#Spherical)で記述．
 
 ## 絶対指定
 ### abs_pos
-VectorかSphericalで絶対座標で記述．
+[Vector](keyword#Vector)か[Spherical](keyword#Spherical)で絶対座標で記述．
 また，`+ vec(0, 0, 1)`のように+をつけると前回の位置からの相対指定になります．
 
 
@@ -71,12 +71,12 @@ VectorかSphericalで絶対座標で記述．
 ```
 
 ### at
-ScorePositionで指定．
+[ScorePosition](keyword#ScorePosition)で指定．
 このキーのタイミング
 
 ### rel_pos
 アバターからの相対的な位置．
-SphericalかVectorで指定．
+[Spherical](keyword#Spherical)か[Vector](keyword#Vector)で指定．
 
 ### blend_type
 補間方法の指定．下記のいずれか．
@@ -88,7 +88,7 @@ SphericalかVectorで指定．
 円柱側面を滑るように動かす．高さ(y軸方向)の移動が等速度になる．
 
 ### keep_until [option] 
-ScorePositionで指定．
+[ScorePosition](keyword#ScorePosition)で指定．
 今のカメラワークを指定時間まで維持する．
 
 
@@ -108,7 +108,7 @@ ScorePositionで指定．
 タイミング
 
 ### rel_pos
-アバターからの相対的な位置．VectorかSphericalで記述．
+アバターからの相対的な位置．[Vector](keyword#Vector)か[Spherical](keyword#Spherical)で記述．
 
 ### blend_type
 補間方法の指定．下記のいずれか．
@@ -120,7 +120,7 @@ ScorePositionで指定．
 円柱側面を滑るように動かす．高さ(y軸方向)の移動が等速度になる．
 
 ### keep_until [option] 
-ScorePositionで指定．
+[ScorePosition](keyword#ScorePosition)で指定．
 今のカメラワークを指定時間まで維持する．
 
 # 任意のオブジェクトを追尾しながら移動
@@ -142,7 +142,7 @@ ScorePositionで指定．
 追尾するオブジェクト名．今の所"avatar"しか対応してません．
 
 ### rel_pos
-targetからの相対的な位置．VectorかSphericalで記述．
+targetからの相対的な位置．[Vector](keyword#Vector)か[Spherical](keyword#Spherical)で記述．
 
 ### blend_type
 補間方法の指定．下記のいずれか．
@@ -154,7 +154,7 @@ targetからの相対的な位置．VectorかSphericalで記述．
 円柱側面を滑るように動かす．高さ(y軸方向)の移動が等速度になる．
 
 ### keep_until [option] 
-ScorePositionで指定．
+[ScorePosition](keyword#ScorePosition)で指定．
 今のカメラワークを指定時間まで維持する．
 
 
@@ -176,14 +176,14 @@ ScorePositionで指定．
 
 ## 相対指定
 ### origin
-基準となる位置．VectorかSphericalで位置を指定するか，avatarキーワードが使えます．
+基準となる位置．[Vector](keyword#Vector)か[Spherical](keyword#Spherical)で位置を指定するか，avatarキーワードが使えます．
 
 ### rel_pos
-originからの相対的な位置．VectorかSphericalで記述．
+originからの相対的な位置．[Vector](keyword#Vector)か[Spherical](keyword#Spherical)で記述．
 
 ## 絶対指定
 ### abs_pos
-VectorかSphericalで絶対座標を記述．
+[Vector](keyword#Vector)か[Spherical](keyword#Spherical)で絶対座標を記述．
 また，`+ vec(0, 0, 1)`のように+をつけると前回の位置からの相対指定になります．
 
 ### blend_type
@@ -200,5 +200,5 @@ VectorかSphericalで絶対座標を記述．
 絶対指定の場合は，自動でlinearが選択されます.
 
 ### keep_until [option] 
-ScorePositionで指定．
+[ScorePosition](keyword#ScorePosition)で指定．
 今のカメラワークを指定時間まで維持する．

@@ -12,8 +12,8 @@
 ```
 
 ### forward_color
-アバターの前方向のコースラインの色．Colorで指定．
+アバターの前方向のコースラインの色．[Color](keyword#Color)で指定．
 
 ### backward_color
-アバターの後ろ方向のコースラインの色．Colorで指定．
+アバターの後ろ方向のコースラインの色．[Color](keyword#Color)で指定．
 
