@@ -13,3 +13,6 @@
         - [色の変更](course_line_color)
         - [形状](course_line_waypoints)
     - [cameraの記述方法](camera_format)
+        - [移動制御](camera_position_key)
+        - [姿勢制御](camera_rotation_key)
+        
