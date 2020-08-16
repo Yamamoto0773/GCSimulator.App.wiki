@@ -71,19 +71,19 @@ camera.animation.position_keysの中に書いていきます．
     "rel_rot": {
         "pan": -4
     },
-    "keep_until": "4"
+    "keep_until": "+ 2/4"
 }
 ```
 
 ### at
-[ScorePosition](keyword#ScorePosition)で指定．
-このキーのタイミング
+このキーのタイミング．
+[ScorePosition](keyword#ScorePosition)か，+[Fraction](keyword#Fraction)で指定．
 
 ### rel_rot
 [rel_rotの解説](#rel_rotの解説)
 
 ### keep_until [option] 
-[ScorePosition](keyword#ScorePosition)で指定．
+[ScorePosition](keyword#ScorePosition)か，+[Fraction](keyword#Fraction)で指定．
 今のカメラワークを指定タイミングまで維持する．
 
 
@@ -96,11 +96,12 @@ camera.animation.position_keysの中に書いていきます．
     "rel_rot": {
         "rotation": "attd(3, 0, 40)"
     },
-    "keep_until": "4"
+    "keep_until": "+ 1/4"
 }
 ```
 ### at
-タイミング
+タイミング．
+[ScorePosition](keyword#ScorePosition)か，+[Fraction](keyword#Fraction)で指定．
 
 ### rel_rot
 追加で行う回転
@@ -108,9 +109,8 @@ camera.animation.position_keysの中に書いていきます．
 [rel_rotの解説](#rel_rotの解説)
 
 ### keep_until [option]
-[ScorePosition](keyword#ScorePosition) で指定．
+[ScorePosition](keyword#ScorePosition)か，+[Fraction](keyword#Fraction)で指定．
 今のカメラワークを指定タイミングまで維持する．
-
 
 
 
@@ -128,7 +128,8 @@ camera.animation.position_keysの中に書いていきます．
 ```
 
 ### at
-タイミング
+タイミング．
+[ScorePosition](keyword#ScorePosition)か，+[Fraction](keyword#Fraction)で指定．
 
 ### target
 追尾するオブジェクト名．今の所"avatar"しか対応してません．
@@ -139,8 +140,8 @@ camera.animation.position_keysの中に書いていきます．
 [rel_rotの解説](#rel_rotの解説)
 
 ### keep_until [option]
-[ScorePosition](keyword#ScorePosition) で指定．
 今のカメラワークを指定タイミングまで維持する．
+[ScorePosition](keyword#ScorePosition)か，+[Fraction](keyword#Fraction)で指定．
 
 
 
@@ -159,7 +160,8 @@ camera.animation.position_keysの中に書いていきます．
 相対指定か絶対指定どっちかで記述します．
 
 ### at
-タイミング
+タイミング．
+[ScorePosition](keyword#ScorePosition)か，+[Fraction](keyword#Fraction)で指定．
 
 ## 相対指定
 ### look_at
@@ -172,6 +174,11 @@ look_atした後に，追加で行う回転．
 ## 絶対指定
 ### abs_rot
 [abs_rotの解説](#abs_rotの解説)
+
+
+### keep_until [option]
+今のカメラワークを指定タイミングまで維持する．
+[ScorePosition](keyword#ScorePosition)か，+[Fraction](keyword#Fraction)で指定．
 
 
 

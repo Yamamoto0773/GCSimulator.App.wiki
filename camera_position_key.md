@@ -66,12 +66,12 @@ originからの相対的な位置．[Vector](keyword#Vector)か[Spherical](keywo
     "at": "2:1/4",
     "rel_pos": "sph(30, -50, 5)",
     "blend_type": "spherical",
-    "keep_until": "4"
+    "keep_until": "+ 1/1"
 }
 ```
 
 ### at
-[ScorePosition](keyword#ScorePosition)で指定．
+[ScorePosition](keyword#ScorePosition)か，+[Fraction](keyword#Fraction)で指定．
 このキーのタイミング
 
 ### rel_pos
@@ -88,7 +88,7 @@ originからの相対的な位置．[Vector](keyword#Vector)か[Spherical](keywo
 円柱側面を滑るように動かす．高さ(y軸方向)の移動が等速度になる．
 
 ### keep_until [option] 
-[ScorePosition](keyword#ScorePosition)で指定．
+[ScorePosition](keyword#ScorePosition)か，+[Fraction](keyword#Fraction)で指定．
 今のカメラワークを指定時間まで維持する．
 
 
@@ -97,15 +97,16 @@ originからの相対的な位置．[Vector](keyword#Vector)か[Spherical](keywo
 ```json
 {
     "type": "unfollow_avatar",
-    "at": "2:1/4",
+    "at": "10:3/4",
     "rel_pos": "sph(30, -50, 5)",
     "blend_type": "spherical",
-    "keep_until": "4"
+    "keep_until": "+ 1/4"
 }
 ```
 
 ### at
-タイミング
+タイミング．
+[ScorePosition](keyword#ScorePosition)か，+[Fraction](keyword#Fraction)で指定．
 
 ### rel_pos
 アバターからの相対的な位置．[Vector](keyword#Vector)か[Spherical](keyword#Spherical)で記述．
@@ -120,7 +121,7 @@ originからの相対的な位置．[Vector](keyword#Vector)か[Spherical](keywo
 円柱側面を滑るように動かす．高さ(y軸方向)の移動が等速度になる．
 
 ### keep_until [option] 
-[ScorePosition](keyword#ScorePosition)で指定．
+[ScorePosition](keyword#ScorePosition)か，+[Fraction](keyword#Fraction)で指定．
 今のカメラワークを指定時間まで維持する．
 
 # 任意のオブジェクトを追尾しながら移動
@@ -131,12 +132,13 @@ originからの相対的な位置．[Vector](keyword#Vector)か[Spherical](keywo
     "target": "avatar",
     "rel_pos": "sph(30, -50, 5)",
     "blend_type": "spherical",
-    "keep_until": "4"
+    "keep_until": "+ 1/4"
 }
 ```
 
 ### at
-タイミング
+タイミング．
+[ScorePosition](keyword#ScorePosition)か，+[Fraction](keyword#Fraction)で指定．
 
 ### target
 追尾するオブジェクト名．今の所"avatar"しか対応してません．
@@ -154,7 +156,7 @@ targetからの相対的な位置．[Vector](keyword#Vector)か[Spherical](keywo
 円柱側面を滑るように動かす．高さ(y軸方向)の移動が等速度になる．
 
 ### keep_until [option] 
-[ScorePosition](keyword#ScorePosition)で指定．
+[ScorePosition](keyword#ScorePosition)か，+[Fraction](keyword#Fraction)で指定．
 今のカメラワークを指定時間まで維持する．
 
 
@@ -164,13 +166,13 @@ targetからの相対的な位置．[Vector](keyword#Vector)か[Spherical](keywo
     "type": "unfollow",
     "at": "2:1/4",    
     "abs_pos": "+ vec(0, 0, 0)",
-    "keep_until": "4"
+    "keep_until": "+ 1/4"
 }
 ```
 
 ### at
 タイミング
-
+[ScorePosition](keyword#ScorePosition)か，+[Fraction](keyword#Fraction)で指定．
 
 相対指定か絶対指定どっちか
 
@@ -200,5 +202,5 @@ originからの相対的な位置．[Vector](keyword#Vector)か[Spherical](keywo
 絶対指定の場合は，自動でlinearが選択されます.
 
 ### keep_until [option] 
-[ScorePosition](keyword#ScorePosition)で指定．
+[ScorePosition](keyword#ScorePosition)か，+[Fraction](keyword#Fraction)で指定．
 今のカメラワークを指定時間まで維持する．
