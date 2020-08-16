@@ -53,6 +53,7 @@
 | F3 | デバッグ表示 on/off |
 | F4 | グリッド表示 on/off |
 | Esc 長押し | タイトル画面に戻る |
+| Tab | vec, sph切り替え |
 
 ※ ウィンドウ系はすべてEscキーで閉じれます\
 ※ 拍の移動距離は，QuickAction内のBeat Count Scaleの値が使われます．
