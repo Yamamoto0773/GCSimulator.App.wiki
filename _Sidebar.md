@@ -15,4 +15,5 @@
     - [cameraの記述方法](camera_format)
         - [移動制御](camera_position_key)
         - [姿勢制御](camera_rotation_key)
+        - [広角望遠切り替え](camera_projection_key)
         
