@@ -19,6 +19,10 @@ ver 0.2.xでは，180度以上の回転の補間ができません．1回の回�
 
 [解説ページ](camera_rotation_key)
 
+# 広角望遠切り替え
+
+[解説ページ](camera_projection_key)
+
 
 # 別ファイルへの記述
 
