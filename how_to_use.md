@@ -63,6 +63,7 @@
 
 |項目|意味|
 | ---- | ---- |
+| BEAT COUNT STYLE | 拍カウントのスタイル |
 | BEAT COUNT SCALE | 拍カウントの刻み幅 |
 | TARGET RENDERING | ターゲットを描画するか|
 
