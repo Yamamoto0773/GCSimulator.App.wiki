@@ -27,7 +27,7 @@
             "play_start_delay": 0.225
         },
         "high_speed": 1.0,
-         "title_cutin": {
+        "title_cutin": {
             "path": "title2.png",
             "width": 0.7,
         },
