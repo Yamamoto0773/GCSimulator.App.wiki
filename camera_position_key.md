@@ -139,13 +139,6 @@ targetからの相対的な位置．[Vector](keyword#Vector)か[Spherical](keywo
 }
 ```
 
-unfollowキーワードを使うと，アバターがコースラインの形状によらず直線移動すると仮定して，カメラワークが作成されます．(図の破線部)\
-この仮想の直線運動の始まりは前の要素のタイミング，終わりは現在の要素のタイミングです．\
-この直線に動くアバターに対してfollowカメラを使っていると考えることもできます．
-
-<img src="images/unfollow.png" width="600">
-
-
 相対指定か絶対指定どっちか
 ### origin [相対指定の時必要]
 基準となる位置．[Vector](keyword#Vector)か[Spherical](keyword#Spherical)で位置を指定するか，avatarキーワードが使えます．
@@ -186,5 +179,12 @@ type: followをavatar用にカスタムしたもの．targetキーワードが�
 ```
 
 type: unfollowをavatar用にカスタムしたもの．originキーワードが自動でavatarになるため入力を省略できます．
+
+アバターがコースラインの形状によらず直線移動すると仮定して，カメラワークが作成されます．(図の破線部)\
+この仮想の直線運動の始まりは前の要素のタイミング，終わりは現在の要素のタイミングです．\
+この直線に動くアバターに対してfollowカメラを使っていると考えることもできます．
+
+<img src="images/unfollow.png" width="600">
+
 
 相対指定か絶対指定どっちか
