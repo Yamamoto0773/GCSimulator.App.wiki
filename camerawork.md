@@ -6,7 +6,7 @@
 ## キーフレームアニメーションとは
 gcsimでは，キーフレームアニメーションと同じ方法でカメラを動かします．
 
-ある時刻でのカメラの位置や姿勢を記述(図中の点に相当)することで，
+ある時刻でのカメラの位置や姿勢(図中の点に相当)を記述することで，
 それらをつないだ滑らかな動きを作ることができます．
 
 <img src="images/keyframe.png" width="60%">
@@ -61,8 +61,8 @@ gcsimでは，キーフレームアニメーションと同じ方法でカメラ
 アバターを常に追いかける(follow)と追いかけない(unfollow)の2パターンの動きがあります．\
 カメラワークの要素の作成には，必ずどちらの動きにするのか決める必要があります．\
 
-<img src="images/follow.gif" height="60%">
-<img src="images/unfollow.gif" height="60%">
+<img src="images/follow.gif" height="500">
+<img src="images/unfollow.gif" height="500">
 
 
 
