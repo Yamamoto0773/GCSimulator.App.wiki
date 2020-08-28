@@ -129,15 +129,6 @@ keep_untilキーワードを使うと維持したい時間を記述するだけ�
 ### rel_pos
 targetからの相対的な位置．[Vector](keyword#Vector)か[Spherical](keyword#Spherical)で記述．
 
-### blend_type
-
-
-
-### keep_until [option] 
-[ScorePosition](keyword#ScorePosition)か，+[Fraction](keyword#Fraction)で指定．
-今のカメラワークを指定時間まで維持する．
-
-
 # 追尾せずに移動
 ```json
 {
@@ -153,9 +144,6 @@ unfollowキーワードを使うと，アバターがコースラインの形状
 この直線に動くアバターに対してfollowカメラを使っていると考えることもできます．
 
 <img src="images/unfollow.png" width="600">
-
-
-
 
 
 相対指定か絶対指定どっちか
