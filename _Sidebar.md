@@ -13,6 +13,7 @@
         - [色の変更](course_line_color)
         - [形状](course_line_waypoints)
     - [cameraの記述方法](camera_format)
+        - [基本的な考え方](camerawork)
         - [移動制御](camera_position_key)
         - [姿勢制御](camera_rotation_key)
         - [広角望遠切り替え](camera_projection_key)
