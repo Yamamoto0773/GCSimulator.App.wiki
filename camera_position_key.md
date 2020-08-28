@@ -187,4 +187,4 @@ type: unfollowをavatar用にカスタムしたもの．originキーワードが
 <img src="images/unfollow.png" width="600">
 
 
-相対指定か絶対指定どっちか
+相対指定のみ
