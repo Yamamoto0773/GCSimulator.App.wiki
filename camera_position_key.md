@@ -54,10 +54,15 @@ follow_avatar/unfollow_avatarはfollowとunfollowをavatar用にカスタムし�
 ### rel_pos [相対指定で必要]
 基準点からの相対位置．[Vector](keyword#Vector)か[Spherical](keyword#Spherical)で指定．
 
+**重要**
+
+**rel_posですが，`sph(0,90,5)`やvec`(0,10,0)`のように対象の真上に配置すると，**\
+**姿勢の計算がうまくいかなくなるので気をつけて下さい**
+
 
 ### abs_pos [絶対指定で必要]
 [Vector](keyword#Vector)か[Spherical](keyword#Spherical)で絶対座標で記述．
-また，`+ vec(0, 0, 1)`のように+をつけると前回の位置からの相対指定になります．
+また，`+ vec(0,0,1)`のように+をつけると前回の位置からの相対指定になります．
 
 
 ### blend_type

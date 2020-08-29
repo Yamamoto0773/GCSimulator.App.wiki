@@ -1,7 +1,7 @@
 ### **ver 0.2.x**
 
 # カメラの姿勢制御
-camera.animation.position_keysの中に書いていきます．
+camera.animation.rotation_keysの中に書いていきます．
 
 コードが長くなりがちなので，別ファイルに記述することをおすすめします．
 
@@ -30,13 +30,50 @@ camera.animation.position_keysの中に書いていきます．
 }
 ```
 
+動きの種類(follow/unfollow)とavatarあるなしの組み合わせ+初期位置で5種類のtypeがあります．
+
+- [initial](#初期位置設定)
+- [follow](#任意のオブジェクトを追尾しながら移動)
+- [unfollow](#追尾せずに移動)
+- [follow_avatar](#アバターを追尾しつつ移動) 
+- [unfollow_avatar](#アバターを追尾せずに移動)
+
+
+follow_avatar/unfollow_avatarはfollowとunfollowをavatar用にカスタムしたものなので本質的には同じです．
+
+## 姿勢の考え方
+カメラの姿勢は，基準となる姿勢 + 追加で行う回転 を足し合わせることで計算されます．
+
+基準となる姿勢は，目標物(たとえばアバター)を画面の中央におさめたときの姿勢です．\
+追加で行う回転は，目標物を画面の端に映るようにするために姿勢をずらすような回転です．
+
+
 # 共通キーワード
-## type
+### type
 カメラワークのタイプ．initial, follow_avatar, unfollow_avatar, follow, unfollowのいずれか．
 
+### at
+タイミング．
+[ScorePosition](keyword#ScorePosition)か，+[Fraction](keyword#Fraction)で指定．
 
-# 初期位置設定
-カメラの初期姿勢を設定するための要素．rotation_keysの最初に必要です．
+### rel_rot [相対指定の時必要]
+追加で行う回転を指定します．必要ない場合は `"rel_rot": {}` のように空にします．\
+[rel_rotの解説](#rel_rot,abs_rotの解説)
+
+### abs_rot [絶対指定の時必要]
+基準となる姿勢や追加で行う回転を指定せずに，カメラの最終的な姿勢を直接指定します．\
+[abs_rotの解説](#rel_rot,abs_rotの解説)
+
+### keep_until [option]
+[ScorePosition](keyword#ScorePosition)か，+[Fraction](keyword#Fraction)で指定．
+今のカメラワークを指定時間まで維持する．
+
+キーフレームアニメーションなので，カメラワークを維持するためには次の要素に同じものが必要です．\
+keep_untilキーワードを使うと維持したい時間を記述するだけで勝手にやってくれます．
+
+
+# 初期姿勢設定
+カメラの初期姿勢を設定するための要素．**rotation_keysの最初に必要です**
 
 ```json
 {
@@ -47,73 +84,18 @@ camera.animation.position_keysの中に書いていきます．
     }
 },
 ```
-次の相対指定か絶対指定のどちらかで記述
+相対指定か絶対指定のどちらかで記述
 
-## 相対指定
-### look_at
-基準となるカメラの注視点．[Vector](keyword#Vector)か[Spherical](keyword#Spherical)で位置を指定するか，avatarキーワードが使えます．\
+### look_at [相対指定の時必要]
+基準となるカメラの姿勢．[Vector](keyword#Vector)か[Spherical](keyword#Spherical)で位置を指定するか，avatarキーワードが使えます．\
 `avatar`にすると，avatarが画面の中央に収まるようにカメラを回転します．\
 具体的な位置を書くと，その位置が画面の中央に収まるようにカメラを回転します．
 
-### rel_rot
-[rel_rotの解説](#rel_rotの解説)
+### rel_rot [相対指定の時必要]
+目標物を画面の端にするために，追加で行う回転を指定します．
 
-## 絶対指定
-### abs_rot
-[abs_rotの解説](#abs_rotの解説)
-
-
-
-
-# アバターを追尾しながら回転
-```json
-{
-    "type": "follow_avatar",
-    "at": "2:1/4",
-    "rel_rot": {
-        "pan": -4
-    },
-    "keep_until": "+ 2/4"
-}
-```
-
-### at
-このキーのタイミング．
-[ScorePosition](keyword#ScorePosition)か，+[Fraction](keyword#Fraction)で指定．
-
-### rel_rot
-[rel_rotの解説](#rel_rotの解説)
-
-### keep_until [option] 
-[ScorePosition](keyword#ScorePosition)か，+[Fraction](keyword#Fraction)で指定．
-今のカメラワークを指定タイミングまで維持する．
-
-
-
-# アバターを追尾せずに回転
-```json
-{
-    "type": "unfollow_avatar",
-    "at": "2:1/4",
-    "rel_rot": {
-        "rotation": "attd(3, 0, 40)"
-    },
-    "keep_until": "+ 1/4"
-}
-```
-### at
-タイミング．
-[ScorePosition](keyword#ScorePosition)か，+[Fraction](keyword#Fraction)で指定．
-
-### rel_rot
-追加で行う回転
-
-[rel_rotの解説](#rel_rotの解説)
-
-### keep_until [option]
-[ScorePosition](keyword#ScorePosition)か，+[Fraction](keyword#Fraction)で指定．
-今のカメラワークを指定タイミングまで維持する．
-
+### abs_rot [絶対指定の時必要]
+姿勢を絶対指定します．
 
 
 # 任意のオブジェクトを追尾しながら回転
@@ -128,6 +110,7 @@ camera.animation.position_keysの中に書いていきます．
     "keep_until": "4"
 }
 ```
+相対指定のみ可能
 
 ### at
 タイミング．
@@ -135,17 +118,10 @@ camera.animation.position_keysの中に書いていきます．
 
 ### target
 追尾するオブジェクト名．今の所"avatar"しか対応してません．
+targetが常に画面の中央に収まるようになります．
 
 ### rel_rot
 追加で行う回転
-
-[rel_rotの解説](#rel_rotの解説)
-
-### keep_until [option]
-今のカメラワークを指定タイミングまで維持する．
-[ScorePosition](keyword#ScorePosition)か，+[Fraction](keyword#Fraction)で指定．
-
-
 
 # 追尾せずに回転
 ```json
@@ -161,32 +137,54 @@ camera.animation.position_keysの中に書いていきます．
 ```
 相対指定か絶対指定どっちかで記述します．
 
-### at
-タイミング．
-[ScorePosition](keyword#ScorePosition)か，+[Fraction](keyword#Fraction)で指定．
-
-## 相対指定
-### look_at
+### look_at [相対指定の時必要]
 基準となる注視点．[Vector](keyword#Vector)か[Spherical](keyword#Spherical)で位置を指定するか，avatarキーワードが使えます．
 
-### rel_rot
+### rel_rot [相対指定の時必要]
 look_atした後に，追加で行う回転．
-[rel_rotの解説](#rel_rotの解説)
 
-## 絶対指定
-### abs_rot
-[abs_rotの解説](#abs_rotの解説)
-
-
-### keep_until [option]
-今のカメラワークを指定タイミングまで維持する．
-[ScorePosition](keyword#ScorePosition)か，+[Fraction](keyword#Fraction)で指定．
+### abs_rot [絶対指定の時必要]
+絶対指定
 
 
 
+# アバターを追尾しながら回転
+```json
+{
+    "type": "follow_avatar",
+    "at": "2:1/4",
+    "rel_rot": {
+        "pan": -4
+    },
+    "keep_until": "+ 2/4"
+}
+```
+type: followをavatar用にカスタムしたもの．targetが自動でavatarになるので入力を省略できます．
 
-# rel_rotの解説
-look_atした後に追加で行う回転を表現します．注視点を画面の端にずらしたいときに使います．\
+相対指定のみ可能
+### rel_rot
+アバターを画面中央に収めた後に追加で行う回転
+
+
+# アバターを追尾せずに回転
+```json
+{
+    "type": "unfollow_avatar",
+    "at": "2:1/4",
+    "rel_rot": {
+        "rotation": "attd(3, 0, 40)"
+    },
+    "keep_until": "+ 1/4"
+}
+```
+type: unfollowをavatar用にカスタムしたもの．look_atが自動でavatarになるので入力を省略できます．
+
+相対指定のみ可能
+### rel_rot
+追加で行う回転
+
+
+# rel_rot,abs_rotの解説
 次の3パターンの入力ができます．
 
 ## pan,tilt,rollを一括で指定
@@ -241,11 +239,5 @@ pan,tilt,rollを[Attitude](keyword#Attitude)で一括で指定.
 ### roll
 カメラ自体の回転．
 省略すると0になります．
-
-
-# abs_rotの解説
-絶対指定でカメラの姿勢を制御できます．
-
-記述の仕方は`rel_rot`と同じなので省略します．
 
 
