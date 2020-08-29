@@ -147,9 +147,10 @@ targetからの相対的な位置．[Vector](keyword#Vector)か[Spherical](keywo
 originからの相対的な位置．[Vector](keyword#Vector)か[Spherical](keyword#Spherical)で記述．
 
 ### abs_pos [絶対指定の時必要]
+[Vector](keyword#Vector)か[Spherical](keyword#Spherical)で絶対座標で記述．
+また，`+ vec(0, 0, 1)`のように+をつけると前回の位置からの相対指定になります．
 
-### blend_type
-**相対指定した場合のみ利用可能**\
+### blend_type [相対指定した場合のみ利用可能]
 絶対指定の場合は，自動でlinearが選択されます.
 
 
@@ -165,7 +166,10 @@ originからの相対的な位置．[Vector](keyword#Vector)か[Spherical](keywo
 ```
 
 type: followをavatar用にカスタムしたもの．targetキーワードが自動でavatarになるため入力を省略できます．\
-相対指定のみ
+相対指定のみ利用可能
+
+### rel_pos
+avatarからの相対的な位置．[Vector](keyword#Vector)か[Spherical](keyword#Spherical)で記述．
 
 # アバターを追尾せずに移動
 ```json
@@ -186,5 +190,7 @@ type: unfollowをavatar用にカスタムしたもの．originキーワードが
 
 <img src="images/unfollow.png" width="600">
 
+相対指定のみ利用可能
+### rel_pos 
+avatarからの相対的な位置．[Vector](keyword#Vector)か[Spherical](keyword#Spherical)で記述．
 
-相対指定のみ
