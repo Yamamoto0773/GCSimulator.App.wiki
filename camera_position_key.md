@@ -109,10 +109,13 @@ keep_untilキーワードを使うと維持したい時間を記述するだけ�
 相対位置か絶対位置で指定
 
 ### origin [相対指定の時必要]
+基準となる位置．[Vector](keyword#Vector)か[Spherical](keyword#Spherical)で位置を指定するか，avatarキーワードが使えます．
+
 ### rel_pos [相対指定の時必要]
+originからの相対的な位置．[Vector](keyword#Vector)か[Spherical](keyword#Spherical)で指定．
 
 ### abs_pos [絶対指定の時必要]
-
+[Vector](keyword#Vector)か[Spherical](keyword#Spherical)で絶対座標で記述．
 
 
 # 任意のオブジェクトを追尾しながら移動
