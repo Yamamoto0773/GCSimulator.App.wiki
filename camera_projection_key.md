@@ -15,7 +15,8 @@ camera.animation.projection_keysの中に，あるタイミングでのカメラ
                 },
                 {
                     "at": "3",
-                    "rate": 0.0
+                    "rate": 0.0,
+                    "size": 5
                 },
                 {
                     "at": "+ 1/1",
@@ -39,6 +40,14 @@ camera.animation.projection_keysの中に，あるタイミングでのカメラ
 
 0.0で望遠(奥行き感なし)，1.0で広角(通常の3D描画)になります．
 
+### size [option] 
+**v0.2.2 or later**
+
+描画範囲．orthographicで描画する際の描画範囲を指定できます．\
+
+省略すると，現在のカメラとアバターの距離から自動で計算されます．
+
 ### keep_until [option]
 現在の値を指定タイミングまで維持する．
 [ScorePosition](keyword#ScorePosition)か，+[Fraction](keyword#Fraction)で指定．
+

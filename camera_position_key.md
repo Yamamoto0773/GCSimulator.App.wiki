@@ -111,6 +111,9 @@ keep_untilキーワードを使うと維持したい時間を記述するだけ�
 ### origin [相対指定の時必要]
 基準となる位置．[Vector](keyword#Vector)か[Spherical](keyword#Spherical)で位置を指定するか，avatarキーワードが使えます．
 
+**v0.2.2 or later**\
+[特殊キーワード](api_keyword)が使えるようになりました．
+
 ### rel_pos [相対指定の時必要]
 originからの相対的な位置．[Vector](keyword#Vector)か[Spherical](keyword#Spherical)で指定．
 
