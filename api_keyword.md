@@ -41,7 +41,7 @@ polygonコースラインでは多角形の，arcコースラインでは円の�
 atの中は [ScorePosition](keyword#ScorePosition) で指定します．
 ```json
 {
-    "origin": "@course.at(2:3/4).axis_begin"
+    "origin": "@course.at(2:3/4).axis_end"
 }
 ```
 
