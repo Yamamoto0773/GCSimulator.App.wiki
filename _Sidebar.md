@@ -18,4 +18,6 @@
         - [位置制御](camera_position_key)
         - [姿勢制御](camera_rotation_key)
         - [広角望遠切り替え](camera_projection_key)
+    - [backgroundの記述方法](background_format)
+        - [背景色の制御](bg_color_keys_format)
         

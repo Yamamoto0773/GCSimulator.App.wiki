@@ -17,6 +17,8 @@
     "course_line": {
     },
     "camera": {
+    },
+    "background": {
     }
 }
 ```
@@ -30,11 +32,14 @@
 コースラインに関するデータ\
 **camera**\
 カメラに関するデータ．カメラワークとかを記述する
+**background**\
+背景に関するデータ．
 
 
 # 各セクションの記述方法
 [headerセクションの記述方法](header_format)\
 [targetセクションの記述方法](target_format)\
 [course_lineセクションの記述方法](course_line_format)\
-[cameraセクションの記述方法](camera_format)
+[cameraセクションの記述方法](camera_format)\
+[backgroundセクションの記述方法](background_format)
 
