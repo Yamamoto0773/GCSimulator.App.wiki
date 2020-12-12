@@ -19,6 +19,8 @@ GCSimulatorの譜面データフォーマットとかを説明しています．
 また，アプリは落ちないけど想定した動作にならない場合も報告をお願いしたいです．
 この場合は，一緒に譜面データもつけて報告してもらえると助かります．
 
+このリポジトリの[Discussions](https://github.com/Yamamoto0773/GCSimulator.App/discussions)ページでも受け付けています．
+
 ## 報告先
 このリポジトリの [issueページ](../issues) もしくは，ぼくのTwitter (id: nanami0634)\
 新機能要望も受け付けてます．採用されたりされなかったりします．
