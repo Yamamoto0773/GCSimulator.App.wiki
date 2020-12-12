@@ -58,11 +58,11 @@ follow_avatar/unfollow_avatarはfollowとunfollowをavatar用にカスタムし�
 
 ### rel_rot [相対指定の時必要]
 追加で行う回転を指定します．必要ない場合は `"rel_rot": {}` のように空にします．\
-[rel_rotの解説](#rel_rot,abs_rotの解説)
+[rel_rotの解説](#rel_rotabs_rotの解説)
 
 ### abs_rot [絶対指定の時必要]
 基準となる姿勢や追加で行う回転を指定せずに，カメラの最終的な姿勢を直接指定します．\
-[abs_rotの解説](#rel_rot,abs_rotの解説)
+[abs_rotの解説](#rel_rotabs_rotの解説)
 
 ### keep_until [option]
 [ScorePosition](keyword#ScorePosition)か，+[Fraction](keyword#Fraction)で指定．
@@ -93,10 +93,11 @@ keep_untilキーワードを使うと維持したい時間を記述するだけ�
 
 ### rel_rot [相対指定の時必要]
 目標物を画面の端にするために，追加で行う回転を指定します．
+[rel_rotの解説](#rel_rotabs_rotの解説)
 
 ### abs_rot [絶対指定の時必要]
 姿勢を絶対指定します．
-
+[abs_rotの解説](#rel_rotabs_rotの解説)
 
 # 任意のオブジェクトを追尾しながら回転
 ```json
@@ -122,6 +123,7 @@ targetが常に画面の中央に収まるようになります．
 
 ### rel_rot
 追加で行う回転
+[rel_rotの解説](#rel_rotabs_rotの解説)
 
 # 追尾せずに回転
 ```json
@@ -145,9 +147,11 @@ targetが常に画面の中央に収まるようになります．
 
 ### rel_rot [相対指定の時必要]
 look_atした後に，追加で行う回転．
+[rel_rotの解説](#rel_rotabs_rotの解説)
 
 ### abs_rot [絶対指定の時必要]
 絶対指定．
+[abs_rotの解説](#rel_rotabs_rotの解説)
 
 **v0.2.2 or later**\
 +attd記法を使うことで，前回の姿勢からの相対指定ができるようになりました．
@@ -176,6 +180,7 @@ type: followをavatar用にカスタムしたもの．targetが自動でavatar�
 相対指定のみ可能
 ### rel_rot
 アバターを画面中央に収めた後に追加で行う回転
+[rel_rotの解説](#rel_rotabs_rotの解説)
 
 
 # アバターを追尾せずに回転
@@ -194,6 +199,7 @@ type: unfollowをavatar用にカスタムしたもの．look_atが自動でavata
 相対指定のみ可能
 ### rel_rot
 追加で行う回転
+[rel_rotの解説](#rel_rotabs_rotの解説)
 
 
 # rel_rot,abs_rotの解説
