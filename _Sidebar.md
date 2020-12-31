@@ -1,6 +1,7 @@
 - [HOME](./)
 - [アプリの使い方](how_to_use)
-    - [Debug View](debug_view)
+    - [DebugCamera](debug_view)
+    - [Debug表示](debug_display)
 - [譜面データの作り方](how_to_make_score)
 - [譜面データのフォーマット](score_format)
     - [譜面データのキーワード一覧](keyword)
