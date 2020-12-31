@@ -62,7 +62,7 @@ perspective時はortho sizeの値が変化しても描画結果は変わりま�
 ### start index
 現在の描画開始するターゲット番号．
 
-### GLLine
+## GLLine
 現在描画している線の本数
 ### course
 コースラインの描画本数．常に2
