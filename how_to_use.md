@@ -46,7 +46,7 @@
 | r | 譜面データ再読み込み |
 | F12 | QuickActionウィンドウを開く |
 | F2 | 背景タイプ切り替え |
-| F3 | デバッグ表示 on/off |
+| F3 | [デバッグ表示](debug_display) on/off |
 | F4 | グリッド表示 on/off |
 | F5 | game view/[debug view](debug_view) 切り替え|
 | F6 | UI表示切り替え|
