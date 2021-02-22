@@ -120,7 +120,8 @@
 
 
 ---
-**v0.2.6 or later**
+
+### **v0.2.6 or later**
 
 ## title
 曲名
