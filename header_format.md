@@ -149,5 +149,14 @@ UI用に表示される名前
 ### text_bottom_color
 テキストの下側の色
 
+> TIPS: \
+> gcsimが内部で設定しているデフォルトの色は次のとおりです．
+> |diffculty|text_top_color|text_bottom_color|
+> |-|-|-|
+> |simple|`rgbf(0.75, 1.00, 1.00)`|`rgbf(0.75, 1.00, 1.00)`|
+> |normal|`rgbf(1.00, 1.00, 0.75)`|`rgbf(1.00, 1.00, 0.75)`|
+> |hard|`rgbf(1.00, 0.75, 0.75)`|`rgbf(1.00, 0.75, 0.75)`|
+> |extra|`rgbf(1.00, 1.00, 1.00)`|`rgbf(0.50, 0.50, 0.50)`|
+
 ## level_num [option]
 レベルを表す数値．
