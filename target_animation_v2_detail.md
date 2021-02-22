@@ -137,7 +137,7 @@ animationの中にwaypointsキーワードを使うことで，コースライ�
 ### course_name
 観覧車の元になるコースラインの名前．
 [courseline.waypoints.name](course_line_waypoints#name) で設定した名前を指定します．
-形状が `arc` `circle` 以外の場合はエラーになります．
+形状が `arc` 以外の場合はエラーになります．
 
 ### speed
 回転速度．アバターの移動速度に対する比率．省略すると1.0が適用されます
