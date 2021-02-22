@@ -21,6 +21,19 @@
         ],
         "stage_start_at": 0,
         "stage_end_at": 105,
+        "title": "shining star",
+        "artist": "ARTIST",
+        "subtitles": [
+            "Subtitle1",
+            "Subtitle2",
+        ],
+        "difficulty_class": 2,
+        "stage_name": {
+            "text": "DEMO",
+            "text_top_color": "rgbf(0, 1, 1)",
+            "text_bottom_color": "rgbf(0, 1, 1)"
+        },
+        "level_num": 8,
         "music": {
             "path": "music.wav",
             "volume": 0.5,
@@ -102,6 +115,38 @@
 
 (0.0, 0.0)で画面の左上，(1.0, 1.0)で画面の右下になります．
 
-
 ## designers [option]
 譜面制作者とか書けます
+
+
+---
+**v0.2.6 or later**
+
+## title
+曲名
+## artist [option]
+アーティスト
+## subtitles [option]
+サブタイトル
+## difficulty_class
+難易度区分．以下の表のように0～3の数値で指定．
+この値に基づいてグルーヴゲージの増減量が決定されます．
+
+|||
+|-|-|
+|easy|0|
+|normal|1|
+|hard|2|
+|extra|3|
+
+## stage_name [option]
+難易度を表す名前をカスタムしたい場合に必要．
+### text
+UI用に表示される名前
+### text_top_color
+テキストの上側の色
+### text_bottom_color
+テキストの下側の色
+
+## level_num [option]
+レベルを表す数値．

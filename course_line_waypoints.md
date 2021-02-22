@@ -44,7 +44,11 @@ ver0.2.0では，以下の形状をサポートしています．
 線の形状．line, arc, polygon, arc_spiral, polygon_spiral, sin_wave, triangle_wave, square_waveのいずれか
 
 ### start_at
-線の始点のタイミング．[ScorePosition](keyword#ScorePosition)か，`+ 1/4`のように相対指定も可能．
+線の始点のタイミング．[ScorePosition](api_keyword#ScorePosition)か，`+ 1/4`のように相対指定も可能．
+
+### name
+**v0.2.6** 以降で利用可能．
+形状に名前をつけられます．つけた名前は [CourseLineAPI](api_keyword#CourseLine) で利用できます．
 
 ## 直線以外の形状に共通のキーワード
 ### end_direction [オプション]

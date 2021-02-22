@@ -25,6 +25,7 @@
 |  SE VOLUME  |  効果音の音量  |
 |  AUTO RELOAD  |  譜面データが保存されたときに自動で読み込むか  |
 |  LAUNCH  | ここにカーソルを合わせてEnterで起動 |
+| LANGUAGE | [**v0.2.6 or later**] 言語選択．JapaneseかEnglishから選択 |
 |  CREDITS  | クレジット表示 |
 
 
@@ -50,6 +51,7 @@
 | F4 | グリッド表示 on/off |
 | F5 | game view/[debug view](debug_view) 切り替え|
 | F6 | UI表示切り替え|
+|u| [**v0.2.6 or later**] CourseAnimationLineの表示切り替え|
 | Esc 長押し | タイトル画面に戻る |
 | Tab | vec, sph切り替え |
 
