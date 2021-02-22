@@ -4,6 +4,10 @@
 
 ここでは，ターゲットアニメーションの具体的な書き方について解説しています．
 
+ターゲットアニメーションのデモ譜面はこちらで公開しています．参考にどうぞ\
+[v0.2.6AnimationDemo](https://github.com/Yamamoto0773/GCSimulator.App/releases/tag/v0.2.6)
+
+
 
 ## 共通キーワード
 ### type
