@@ -114,7 +114,7 @@ gcsimのscoreディレクトリ内にShiningStarという譜面があるので�
 [解説ページ](camera_format)
 
 ## 5. ターゲットの移動アニメーションの付け方
-[解説ページ](target_animation)
+[解説ページ](target_animation_v2)
 
 ## 6. 背景の設定
 [解説ページ](background_format)

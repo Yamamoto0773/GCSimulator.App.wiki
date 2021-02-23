@@ -26,7 +26,7 @@
 ### use_hit2_in_animation [**v0.2.6で廃止**]
 >移動アニメーションをつけたHITターゲットを自動でHIT2として扱うかの設定．デフォルトは true
 
-**v0.2.6**で廃止されました．代わりに [target.animation](target_animation_v2#use_hit2) 側で設定してください．
+**v0.2.6**で廃止されました．代わりに [target.animation](target_animation_v2_detail#use_hit2) 側で設定してください．
 
 ### force_apply_hit2_color_to_animated_hit
 `use_hit2_in_animation`で見た目をHIT2にした後に，色もHIT2と同じものを使うかの設定．デフォルトはfalse
@@ -125,4 +125,4 @@ lcw, lccwは斜めdualslude用の角度幅です．
 
 
 ### animation [オプション]
-ターゲットの移動アニメーション．[解説ページ](target_animation)
+ターゲットの移動アニメーション．[解説ページ](target_animation_v2)
