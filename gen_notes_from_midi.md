@@ -5,7 +5,8 @@
 DAWでターゲットのタイミングをノートとして打ち込みそれをmidiファイルに書き出すことで，簡単にターゲット配置ができます．
 
 ## 変換アプリダウンロード
-GCSimulatorをダウンロードしたページで公開しています.
+
+[MIDItoGCScore_2020_08_16](https://github.com/Yamamoto0773/GCSimulator.App/releases/tag/v0.2.0)
 
 
 ## 注意
@@ -50,6 +51,13 @@ MacだとMIDIファイルをMIDItoGCScoreにドラッグ&ドロップしたと�
 > スライドの方向は，DAWの打ち込み操作で表現することができません．申し訳NASA
 
 2. **拍子とテンポを埋め込むフォーマット**で，midiファイルを書き出します
+
+    例としてReaper v6.23 の場合のExport MIDIウィンドウはこんな感じになっています．\
+    ここで，`Multitrack MIDI file` を選択し，`Embed project tempo/time signature changes`にチェックをいれます\
+    他のDAWも似たような感じで操作してください
+
+    <img src="images/reaper6.2.3_ExportMidi.png" width="400">
+
 1. MIDItoGCScoreを起動し，アプリの指示に従って操作します．
 1. "譜面データを作成しました"と表示されれば変換成功です．
 1. notes.jsonがmidiファイルと同じディレクトリに作成されます．

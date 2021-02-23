@@ -74,6 +74,12 @@
 ## stage_end_at [option]
 ステージの終了タイミング．秒指定
 
+
+`stage_start_at`, `stage_end_at`, `music.play_start_delay` の関係性は次の図をご覧ください
+
+<img src="images/gcsimTimeline.png" width="700">
+
+
 ## music
 曲に関する情報
 ### path
