@@ -56,7 +56,7 @@ MacだとMIDIファイルをMIDItoGCScoreにドラッグ&ドロップしたと�
     ここで，`Multitrack MIDI file` を選択し，`Embed project tempo/time signature changes`にチェックをいれます\
     他のDAWも似たような感じで操作してください
 
-    <img src="images/reaper6_23_ExportMidi.png" width="400">
+    <img src="images/reaper6_23_export_midi.png" width="400">
 
 1. MIDItoGCScoreを起動し，アプリの指示に従って操作します．
 1. "譜面データを作成しました"と表示されれば変換成功です．
