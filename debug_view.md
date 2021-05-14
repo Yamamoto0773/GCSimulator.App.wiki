@@ -34,7 +34,7 @@ Debug View時に，F1 or / を押すことで操作方法を確認できます�
 ## 視錐台の表示
 **[v0.2.7 or later]**
 
-<img src="images/frustum.png" width="400">
+<img src="images/frustum_area.png" width="400">
 
 0キーを押すことでGameCameraの視錐台(描画空間)を表示切り替えできます．
 
