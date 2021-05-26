@@ -48,11 +48,16 @@
 
 また，`hsvf(1.0, 1.0, 1.0, 1.0)`のように，透明度は0.0～1.0で指定できます．
 
-### HTML Color Code
-
+### Hex Color Code
 `#ffffff`のように，16進数でRGBの順で指定．
 
 また，`#ffffffff`のようにRGBAで指定もできます．
+
+### Hex Color Code (short)
+`#fff`のように，16進数でRGBの順で指定．
+RGB各要素を16段階(0～f)で指定する形式です．
+
+また，`#ffff`のようにRGBAで指定もできます．
 
 
 ## Vector

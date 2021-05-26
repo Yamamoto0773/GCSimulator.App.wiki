@@ -23,4 +23,6 @@
         - [広角望遠切り替え](camera_projection_key)
     - [backgroundの記述方法](background_format)
         - [背景色の制御](bg_color_keys_format)
+    - [avatarの記述方法](avatar_format)
+        - [Avatarの着色](avatar_color_key)
         

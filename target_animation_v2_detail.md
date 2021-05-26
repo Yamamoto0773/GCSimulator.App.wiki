@@ -125,14 +125,15 @@ animationの中にwaypointsキーワードを使うことで，コースライ�
         "type": "wheel",
         "draw_line": true,
         "course_name": "arc2",
-        "speed": 1.0
+        "speed": 1.0,
+        "start_at": "-10/1",
+        "end_at": "+10/1",
     },
 }
 ```
 
 ### draw_line
 ターゲットが移動する軌跡を描画するか．trueかfalseで指定します．省略するとtrueが適用されます．
-
 
 ### course_name
 観覧車の元になるコースラインの名前．
@@ -150,5 +151,20 @@ animationの中にwaypointsキーワードを使うことで，コースライ�
 > `arc` コースラインに位置しないターゲットは無視され，アニメーションがつきません
 
 
+### start_at [option]
+**[v0.2.8 or later]**\
+観覧車の線の表示開始タイミング．
+[ScorePosition](keyword#ScorePosition)か，-[Fraction](keyword#Fraction)で指定．
+相対指定の場合，ノーツの判定タイミングからの時間になります．
 
+省略した場合はノーツの表示タイミングが採用されます．
+
+
+### end_at [option]
+**[v0.2.8 or later]**\
+観覧車の線の表示終了タイミング．
+[ScorePosition](keyword#ScorePosition)か，+[Fraction](keyword#Fraction)で指定．
+相対指定の場合，ノーツの判定タイミングからの時間になります．
+
+省略した場合は，ノーツ判定時点のコースライン後方の長さが採用されます．
 
