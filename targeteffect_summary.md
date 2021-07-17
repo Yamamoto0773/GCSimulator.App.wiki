@@ -20,8 +20,8 @@
 
 |skin_type|subtype a|subtype b|subtype c|subtype d|subtype e|
 |:-:|:-:|:-:|:-:|:-:|:-:|
-|brightness|<img src="images/effect/brightness_a.png" height="200">|<img src="images/effect/brightness_b.png" height="200">|<img src="images/effect/brightness_c.png" height="200">|<img src="images/effect/brightness_d.png" height="200">|なし|
-|system_star|<img src="images/effect/systemstar_a.png" height="200">|<img src="images/effect/systemstar_b.png" height="200">|<img src="images/effect/systemstar_c.png" height="200">|なし|なし|
+|brightness|<img src="images/effect/brightness_a.PNG" height="150">|<img src="images/effect/brightness_b.PNG" height="150">|<img src="images/effect/brightness_c.PNG" height="150">|<img src="images/effect/brightness_d.PNG" height="150">|なし|
+|system_star|<img src="images/effect/systemstar_a.PNG" height="150">|<img src="images/effect/systemstar_b.PNG" height="150">|<img src="images/effect/systemstar_c.PNG" height="150">|なし|なし|
 
 
 
