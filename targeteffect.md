@@ -16,21 +16,21 @@
 
 ```json
 {
-	"target": {
-		"notes": [
-			{
-				"type": "hit",
-				"at": "6:1/1",
-				"effect": {
-					"animation_type": "turbine",
-					"skin_subtype": "b",
+    "target": {
+        "notes": [
+            {
+                "type": "hit",
+                "at": "6:1/1",
+                "effect": {
+                    "animation_type": "turbine",
+                    "skin_subtype": "b",
                     "duration": "+4/4",
-					"color": "rgbf(1,0,0)",					
-					"direction": "-90",
+                    "color": "rgbf(1,0,0)",					
+                    "direction": "-90",
                     "use_system_skin": false,
-					"cw": true
-				}
-			},
+                    "cw": true
+                }
+            },
             {
                 "type": "scratch",
                 "at": "7",
@@ -38,20 +38,20 @@
                 "color": "rgbf(1, 1, 0.5)",
                 "effect": {
                     "use_system_skin": true,
-					"animation_type": "ring",
-					"skin_subtype": "b",
-					"color": "rgbf(1,1,1)",
-				},
+                    "animation_type": "ring",
+                    "skin_subtype": "b",
+                    "color": "rgbf(1,1,1)",
+                },
                 "long_effect": {
-					"skin_subtype": "b",
+                    "skin_subtype": "b",
                     "color": "rgbf(1,0,0)"
-				}
+                }
             },
             {
-				"type": "critical",
-				"at": "9",
-				"effect": null
-			},
+                "type": "critical",
+                "at": "9",
+                "effect": null
+            },
         ]
     }
 }
