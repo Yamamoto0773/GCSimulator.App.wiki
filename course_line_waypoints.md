@@ -172,8 +172,11 @@ radius, end_angle, end_at, side_intervalのうち，2つが必要です．
 ```
 ![](images/sin_wave.png)
 
+**v0.2.9 or later**\
+90度刻み制限は廃止され，自由な角度のsin波が描けるようになりました
+
 ### start_angle [オプション]
-始点の角度．90度刻み．
+始点の角度．
 
 ### interval
 sin(t) [0 <= t <= π/2] の軌跡にかかる時間．分数で指定．\
@@ -192,7 +195,8 @@ sin(π/2) と π/2の長さの比．大きいほど縦に長い波形になる�
 ### 終了条件
 次の2つのキーワードのうち，1つが必要です．
 ### end_angle
-終点の角度．90度刻み
+終点の角度．
+
 ### end_at
 終点のタイミング．[ScorePosition](keyword#ScorePosition)か+[Fraction](keyword#Fraction)で指定．
 

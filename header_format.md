@@ -40,6 +40,7 @@
             "play_start_delay": 0.225
         },
         "high_speed": 1.0,
+        "default_skin_type": "brightness",
         "title_cutin": {
             "path": "title2.png",
             "width": 0.7,
@@ -166,3 +167,14 @@ UI用に表示される名前
 
 ## level_num [option]
 レベルを表す数値．
+
+
+---
+### **v0.2.9 or later**
+
+### default_skin_type
+ターゲットエフェクトのデフォルトスキン．
+
+brightnessかsystem_starのどれか．
+
+参考: [targeteffect_summary](targeteffect_summary)

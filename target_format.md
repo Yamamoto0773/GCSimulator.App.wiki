@@ -126,3 +126,6 @@ lcw, lccwは斜めdualslude用の角度幅です．
 
 ### animation [オプション]
 ターゲットの移動アニメーション．[解説ページ](target_animation_v2)
+
+### effect [オプション]
+ターゲットエフェクト [解説ページ](targeteffect)

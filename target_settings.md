@@ -10,6 +10,7 @@
 - 出現タイミング
 - 色
 - アニメーション
+- ターゲットエフェクト
 
 ```json
 {
@@ -20,11 +21,23 @@
         "type_settings": [
             {
                 "type": "hit",
-                "color": "rgbf(1, 1, 1)"
+                "color": "rgbf(1, 1, 1)",
+                "effect": {
+					"animation_type": "point",
+					"skin_subtype": "b",
+					"color": "rgbf(1,1,1)",
+					"duration": "+4/4",
+				},
             },
             {
                 "type": "critical",
-                "color": "rgbf(0, 0, 1)"
+                "color": "rgbf(0, 0, 1)",
+                "effect": {
+					"animation_type": "point",
+					"skin_subtype": "b",
+					"color": "rgbf(1,1,1)",
+					"duration": "+4/4",
+				},
             }
         ]
     }
@@ -56,6 +69,7 @@
             {
                 "since": "10",
                 "until": "12",
+                "type_mask": ["hold", "dualhold"],
                 "color": "rgbf(0, 1, 0)",
                 "appear_at": "-4/8",
                 "animation_of": "hoge"
@@ -74,6 +88,28 @@
 ### animation_of
 target.animations内に記述したアニメーションの名前
 
+### type_mask **[v0.2.9 or later]**
+設定を反映するターゲットタイプ．省略すると全てのターゲットに反映されます．
+
+`"type_mask": ["hit"]` でhitのみに設定を反映できます．
+
+以下のキーワードが使用可能です．
+|keyword||
+|-|-|
+|hit||
+|hit2||
+|critical||
+|hold||
+|dualhold||
+|slide||
+|slidehold||
+|dualslide||
+|beat||
+|scratch||
+|adlib||
+|point|非ロングターゲット|
+|long|ロングターゲット|
+|all|全てのターゲット|
 
 
 ## 設定の優先順位
