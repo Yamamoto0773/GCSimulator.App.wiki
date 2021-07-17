@@ -23,21 +23,21 @@
                 "type": "hit",
                 "color": "rgbf(1, 1, 1)",
                 "effect": {
-					"animation_type": "point",
-					"skin_subtype": "b",
-					"color": "rgbf(1,1,1)",
-					"duration": "+4/4",
-				},
+                    "animation_type": "point",
+                    "skin_subtype": "b",
+                    "color": "rgbf(1,1,1)",
+                    "duration": "+4/4",
+                },
             },
             {
                 "type": "critical",
                 "color": "rgbf(0, 0, 1)",
                 "effect": {
-					"animation_type": "point",
-					"skin_subtype": "b",
-					"color": "rgbf(1,1,1)",
-					"duration": "+4/4",
-				},
+                    "animation_type": "point",
+                    "skin_subtype": "b",
+                    "color": "rgbf(1,1,1)",
+                    "duration": "+4/4",
+                },
             }
         ]
     }
