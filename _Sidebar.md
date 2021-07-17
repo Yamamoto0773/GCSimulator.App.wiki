@@ -12,6 +12,8 @@
         - [midiファイルからターゲット配置の生成](gen_notes_from_midi)
         - [移動アニメーションの付け方](target_animation_v2)
         - [移動アニメーションの書き方](target_animation_v2_detail)
+        - [ターゲットエフェクト概要](targeteffect_summary)
+        - [ターゲットエフェクトの書き方](targeteffect)
     - [course_lineの記述方法](course_line_format)
         - [表示区間の制御](course_line_culling)
         - [色の変更](course_line_color)
