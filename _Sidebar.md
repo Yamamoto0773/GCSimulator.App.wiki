@@ -9,6 +9,7 @@
     - [headerの記述方法](header_format)
     - [targetの記述方法](target_format)
         - [ターゲットの一括設定](target_settings)
+        - [ターゲット設定テンプレート](type_settings_template)
         - [midiファイルからターゲット配置の生成](gen_notes_from_midi)
         - [移動アニメーションの付け方](target_animation_v2)
         - [移動アニメーションの書き方](target_animation_v2_detail)

@@ -41,5 +41,7 @@
 |circle|cw (回転の向き)|no|<img src="images/effect/effect_circle.gif" height="200">|
 
 
+## 設定テンプレート
 
+エフェクト設定済みのテンプレート → [type_settings_template](type_settings_template)
 

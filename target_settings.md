@@ -12,6 +12,8 @@
 - アニメーション
 - ターゲットエフェクト
 
+色，エフェクト設定済みのテンプレート → [type_settings_template](type_settings_template)
+
 ```json
 {
     "target": {
