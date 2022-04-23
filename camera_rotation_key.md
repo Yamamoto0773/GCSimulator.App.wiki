@@ -153,17 +153,6 @@ look_atした後に，追加で行う回転．
 絶対指定．
 [abs_rotの解説](#rel_rotabs_rotの解説)
 
-**v0.2.2 or later**\
-+attd記法を使うことで，前回の姿勢からの相対指定ができるようになりました．
-```json
-{
-    "abs_rot": {
-        "rotation": "+ attd(0,0,0)"
-    }
-}
-```
-
-
 # アバターを追尾しながら回転
 ```json
 {
@@ -220,6 +209,17 @@ rel_rot,abs_rot内では，3パターンの方法で姿勢を表現します．
 ### rotation
 pan,tilt,rollを[Attitude](keyword#Attitude)で一括で指定.
 
+**v0.2.2 or later**\
++attd記法を使うことで，前回の姿勢からの相対指定ができるようになりました．
+ただし，"rel_rot"では使えません．
+
+```json
+{
+    "abs_rot": {
+        "rotation": "+ attd(0,0,0)"
+    }
+}
+```
 
 ## 2つの方向ベクトルで指定
 ```json
