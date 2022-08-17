@@ -4,6 +4,9 @@
 follow編では，アバターを画面内の同じ場所に収めるカメラワークを紹介します．
 
 ## アバターのまわりを旋回する
+<img src="images/cam-tips1.gif" width="300">
+
+
 一番基本的なカメラワークです．
 5小節目では真後(-180度)，7小節目では斜め後ろ(-110度)にカメラを移動します．position_keysのblend_typeでsphericalを指定しているので，アバターとの距離を一定に保ちながら移動します．
 
@@ -92,10 +95,11 @@ follow編では，アバターを画面内の同じ場所に収めるカメラ�
 
 </div></details>
 
-<img src="images/cam-tips1.gif" width="300">
 
 
 ## アバターのまわりを直線的に移動する
+<img src="images/cam-tips2.gif" width="300">
+
 
 blend_typeをlinearにすると，カメラは最短距離で移動します．
 角度によってはアバターに急接近するので，トリッキーな演出に使えます．
@@ -187,10 +191,10 @@ blend_typeをlinearにすると，カメラは最短距離で移動します．
 
 </div></details>
 
-<img src="images/cam-tips2.gif" width="300">
 
 
 ## アバターを画面端に置く
+<img src="images/cam-tips3.gif" width="300">
 
 アバターを横から見る場合など，カメラの位置によっては次のノーツが見えづらくなります．
 
@@ -298,9 +302,4 @@ rel_rot内は，いくつかのキーワードが使えます．詳しくは [�
 ```
 
 </div></details>
-
-<img src="images/cam-tips3.gif" width="300">
-
-
-
 
