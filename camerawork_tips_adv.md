@@ -363,7 +363,7 @@ projection_keysはカメラの広角/望遠の割合を変化させるために�
                 "start_at": "1:1/1",
                 "direction": "vec(0, 0, 1)"
             },
-            // 5-9小節目まで三角波
+            // 5-9小節目まで螺旋
             {
                 "type": "arc_spiral",
                 "start_at": "5",
