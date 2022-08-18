@@ -37,6 +37,8 @@ namedの中は [courseline.waypoints.name](course_line_waypoints#name)で設定�
 spiral/arc/polygon系コースラインの軸の始点座標を取得します．\
 polygonコースラインでは多角形の，arcコースラインでは円の中心座標になります．
 
+<img src="images/axis_begin_end.png" width="300">
+
 ### 使い方
 以下のように記述することで，タイミング2:3/4を含むコースラインの軸の始点座標を取得できます．\
 
@@ -51,6 +53,8 @@ polygonコースラインでは多角形の，arcコースラインでは円の�
 ## axis_end
 spiral/arc/polygon系コースラインの軸の終点座標を取得します．\
 polygonコースラインでは多角形の，arcコースラインでは円の中心座標になります．
+
+<img src="images/axis_begin_end.png" width="300">
 
 ### 使い方
 

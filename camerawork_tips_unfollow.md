@@ -381,11 +381,129 @@ rotation_keys
 },
 ```
 
+# 多角形の螺旋を旋回する
 
+
+
+<img src="images/cam-tips8.gif" width="300">
+
+縦に螺旋を配置した場合の例です．
+unfollowの開始と終了のrel_pos(相対位置)に変化をつけることで，ダイナミックなカメラワークになります．
+
+コードでは，rel_posを5小節目でsph(-140, -30, 5), 9小節目でsph(139, 30, 7)にしています．
+
+<details><summary>コード</summary><div>
+
+コースライン
+```jsonc
+{
+    "course_line": {
+        "waypoints": [
+            {
+                "type": "linear",
+                "start_at": "1:1/1",
+                "direction": "vec(0, 0, 1)"
+            },
+            // 5-9小節目まで螺旋
+            {
+                "type": "polygon_spiral",
+                "start_at": "5",
+                "end_at": "9",
+                "start_angle": 45,
+                "end_angle": 1485,
+                "height_scale": 0.4,
+                "axis": "vec(0,1,0)",
+                "end_direction": "vec(-1,0,0)"
+            },
+            {
+                "type": "linear",
+                "start_at": "10:1/1",
+                "direction": "vec(0, 0, 1)"
+            }
+        ]
+    }
+}
+```
+
+カメラpos
+```jsonc
+{
+    "camera": {
+        "animation": {
+            "position_keys": [
+                {
+                    "type": "initial",
+                    "origin": "avatar",
+                    "rel_pos": "sph(-140, -30, 5)"
+                },
+                {
+                    "at": "5",
+                    "type": "follow_avatar",
+                    "rel_pos": "sph(-140, -30, 5)",
+                    "blend_type": "linear"
+                },
+                // 5-9小節目でunfollow
+                {
+                    "at": "9",
+                    "type": "unfollow_avatar",
+                    "rel_pos": "sph(139, 30, 7)",
+                    "blend_type": "spherical"
+                },
+                {
+                    "at": "30",
+                    "type": "follow_avatar",
+                    "rel_pos": "sph(180, -10, 5)",
+                    "blend_type": "spherical"
+                }
+            ],
+        }
+     }
+}
+```
+
+カメラrot
+```jsonc
+{
+    "camera": {
+        "animation": {
+            "rotation_keys": [
+                {
+                    "type": "initial",
+                    "look_at": "avatar",
+                    "rel_rot": {
+                        "pan": -7
+                    }
+                },
+                {
+                    "at": "5",
+                    "type": "follow_avatar",
+                    "rel_rot": {
+                        "pan": -7
+                    }
+                },
+                // 5-9小節目までunfollow
+                {
+                    "at": "9",
+                    "type": "unfollow_avatar",
+                    "rel_rot": {}
+                },
+                {
+                    "at": "10",
+                    "type": "follow_avatar",
+                    "rel_rot": {}
+                }
+            ]
+        }
+    }
+}
+```
+
+</div></details>
 
 
 
 # 螺旋コースラインの中心を進むカメラワーク
+
 
 <img src="images/cam-tips7.gif" width="300">
 
@@ -402,6 +520,12 @@ rotation_keys
 - 5小節目: 螺旋の軸(始点側)よりやや後方に配置
 - 7小節目: 螺旋の軸(終点側)よりやや後方に配置
 
+螺旋の軸は以下のようなイメージです．
+螺旋の開始点側が螺旋の軸の始点側になります．(図のaxis_begin)
+
+<img src="images/axis_begin_end.png" width="300">
+
+
 コードの解説に入ります．
 
 **コースライン側**\
@@ -410,14 +534,14 @@ rotation_keys
 **position_keys側**\
 5,7小節目では，螺旋の軸を基準とした相対位置でカメラの位置を設定しています．
 type:unfollowとoriginキーワードを使うことで，アバター以外のものを基準に座標指定できます．
-originには，vec(10,30,15)のように直接座標を指定できますが，螺旋の軸の開始点と終了点の計算は大変なので，特殊キーワードを使っています．
+originには，vec(10,30,15)のように直接座標を指定できますが，螺旋の軸の開始点と終了点の計算は大変なので，特殊キーワードを使います．
 
 今回ほしいのは，5小節目の螺旋の軸の開始点と終了点の座標です．
 `@course.at(5).axis_begin`
 で，5小節目の螺旋の軸の開始点の座標という意味になります．
 軸の終了点の座標も同様です．
 
-そこからsph(180, 0, 5)だけ離れた場所なので，最終的なカメラの位置は軸の後方になります．もっと螺旋から離れたい場合はsph(180,0,10)のようにすればよいです．
+そこからsph(180, 0, 5)だけ移動した場所なので，最終的なカメラの位置は軸の後方になります．もっと螺旋から離れたい場合はsph(180,0,10)のようにすればよいです．
 
 さて，今回5小節目と7小節目で相対位置は同じなので，アバターの進むスピード(螺旋の移動量)に合わせてカメラが奥に進みます．もし，アバターより早いスピードで移動したい場合は，7小節目のrel_posを調整することになります．
 
@@ -556,14 +680,35 @@ look_atに書いた座標がカメラの注視点になります．
 
 
 
-# 多角形の螺旋を旋回する
+# カメラ完全停止
 
-<img src="images/cam-tips8.gif" width="300">
+この例では以下のようなカメラワークになっています．
+- 初期状態: アバターの斜め後ろに配置
+- 5小節目～4分音符分だけカメラを固定
+- 6小節目までに初期状態と同じ相対位置,姿勢に戻す
 
-縦に螺旋を配置した場合の例です．
-unfollowの開始と終了のrel_pos(相対位置)に変化をつけることで，ダイナミックなカメラワークになります．
+カメラを完全停止する場合は，type:unfollowで絶対指定のキーワードを使います．
 
-コードでは，5小節目でsph(-140, -30, 5), 7小節目でsph(139, 30, 7)にしています．
+**position_keys側**\
+今までアバターや螺旋の軸を基準に位置を決めていましたが，完全停止の場合は絶対座標で指定した方が簡単なので，abs_pos(absolute position)キーワードを使います．
++vec(0,5,10)のように，+を前につけることで前回の絶対座標からの変化量で位置を設定できます．
+今回は，+vec(0,0,0)なので，前回の座標を維持するとなるわけです．
+
+**rotation_keys側**\
+position_keysと同様にabs_rot(absolute rotation)キーワードを使います．
+
+```json
+"rotation": "+attd(0, 0, 0)"
+```
+
+のように+attdを使うことで，前回の姿勢からの変化量で姿勢を設定できます．
+
+**補足**\
+デバッグ表示(F3)のGameCamera/position/abs posでカメラの絶対位置を，attitude/pan,tilt,rollでカメラの姿勢を確認できます．
+Tabキーでsphとvec座標系を切り替えできます．
+
+
+<img src="images/cam-tips9.gif" width="300">
 
 <details><summary>コード</summary><div>
 
@@ -577,16 +722,17 @@ unfollowの開始と終了のrel_pos(相対位置)に変化をつけることで
                 "start_at": "1:1/1",
                 "direction": "vec(0, 0, 1)"
             },
-            // 5-9小節目まで螺旋
+            // 斜め後ろに方向転換
             {
-                "type": "polygon_spiral",
-                "start_at": "5",
-                "end_at": "9",
-                "start_angle": 45,
-                "end_angle": 1485,
-                "height_scale": 0.4,
-                "axis": "vec(0,1,0)",
-                "end_direction": "vec(-1,0,0)"
+                "type": "linear",
+                "start_at": "5:1/4",
+                "direction": "vec(-1, 0, -1)"
+            },
+            // 元の方向に戻す
+            {
+                "type": "linear",
+                "start_at": "5:2/4",
+                "direction": "vec(0, 0, 1)"
             },
             {
                 "type": "linear",
@@ -609,23 +755,30 @@ unfollowの開始と終了のrel_pos(相対位置)に変化をつけることで
                     "origin": "avatar",
                     "rel_pos": "sph(-140, -30, 5)"
                 },
+                // 5小節目までfollow
                 {
                     "at": "5",
                     "type": "follow_avatar",
                     "rel_pos": "sph(-140, -30, 5)",
                     "blend_type": "linear"
                 },
-                // 5-9小節目でunfollow
+                // 4分音符分だけ姿勢を固定
                 {
-                    "at": "9",
-                    "type": "unfollow_avatar",
-                    "rel_pos": "sph(139, 30, 7)",
+                    "at": "5:2/4",
+                    "type": "unfollow",
+                    "abs_pos": "+vec(0,0,0)"
+                },
+                // 6小節目で相対位置をもとに戻す
+                {
+                    "at": "6",
+                    "type": "follow_avatar",
+                    "rel_pos": "sph(-140, -30, 5)",
                     "blend_type": "spherical"
                 },
                 {
                     "at": "30",
                     "type": "follow_avatar",
-                    "rel_pos": "sph(180, -10, 5)",
+                    "rel_pos": "sph(-140, -30, 5)",
                     "blend_type": "spherical"
                 }
             ],
@@ -643,21 +796,26 @@ unfollowの開始と終了のrel_pos(相対位置)に変化をつけることで
                 {
                     "type": "initial",
                     "look_at": "avatar",
-                    "rel_rot": {
-                        "pan": -7
-                    }
+                    "rel_rot": {}
                 },
+                // 5小節目までfollow
                 {
                     "at": "5",
                     "type": "follow_avatar",
-                    "rel_rot": {
-                        "pan": -7
+                    "rel_rot": {}
+                },
+                // 4分音符分だけ姿勢を固定
+                {
+                    "at": "+1/4",
+                    "type": "unfollow",
+                    "abs_rot": {
+                        "rotation": "+attd(0, 0, 0)"
                     }
                 },
-                // 5-9小節目までunfollow
+                // その後，6小節目でアバターが画面中心に映るようにする
                 {
-                    "at": "9",
-                    "type": "unfollow_avatar",
+                    "at": "6",
+                    "type": "follow_avatar",
                     "rel_rot": {}
                 },
                 {
@@ -672,6 +830,5 @@ unfollowの開始と終了のrel_pos(相対位置)に変化をつけることで
 ```
 
 </div></details>
-
 
 
