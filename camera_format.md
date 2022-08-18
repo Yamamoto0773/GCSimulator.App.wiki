@@ -12,17 +12,26 @@ ver 0.2.xでは，180度以上の回転の補間ができません．1回の回�
 
 [解説ページ](camerawork)
 
-# カメラの位置制御
+# カメラワークTips集
 
-[解説ページ](camera_position_key)
+カメラワークの書き方は以下のリンクを参照してください．
+上から順番に読むことをおすすめします．
 
-# カメラの姿勢制御
+[Tips集(follow編)](camerawork_tips_follow)
 
-[解説ページ](camera_rotation_key)
+[Tips集(unfollow編)](camerawork_tips_unfollow)
 
-# 広角望遠切り替え
+[Tips集(応用編)](camerawork_tips_adv)
 
-[解説ページ](camera_projection_key)
+# 細かい書き方はこちら
+
+Tips集がなんとなく理解できるようになって，更に細かい仕様が知りたくなったら
+
+[カメラの位置制御](camera_position_key)
+
+[カメラの姿勢制御](camera_rotation_key)
+
+[広角望遠切り替え](camera_projection_key)
 
 
 # 別ファイルへの記述

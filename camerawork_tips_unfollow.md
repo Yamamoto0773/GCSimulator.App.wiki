@@ -521,7 +521,7 @@ unfollowの開始と終了のrel_pos(相対位置)に変化をつけることで
 - 7小節目: 螺旋の軸(終点側)よりやや後方に配置
 
 螺旋の軸は以下のようなイメージです．
-螺旋の開始点側が螺旋の軸の始点側になります．(図のaxis_begin)
+螺旋の開始側が軸の始点側になります．(図のaxis_begin)
 
 <img src="images/axis_begin_end.png" width="300">
 
@@ -682,6 +682,8 @@ look_atに書いた座標がカメラの注視点になります．
 
 # カメラ完全停止
 
+<img src="images/cam-tips9.gif" width="300">
+
 この例では以下のようなカメラワークになっています．
 - 初期状態: アバターの斜め後ろに配置
 - 5小節目～4分音符分だけカメラを固定
@@ -707,8 +709,6 @@ position_keysと同様にabs_rot(absolute rotation)キーワードを使いま�
 デバッグ表示(F3)のGameCamera/position/abs posでカメラの絶対位置を，attitude/pan,tilt,rollでカメラの姿勢を確認できます．
 Tabキーでsphとvec座標系を切り替えできます．
 
-
-<img src="images/cam-tips9.gif" width="300">
 
 <details><summary>コード</summary><div>
 
