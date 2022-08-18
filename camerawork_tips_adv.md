@@ -170,7 +170,7 @@ rotation_keysのrel_rot内にrollを設定することで，カメラの回転�
 "rel_rot": {
     "product_of": [
         { "roll": 90 },
-        { "tilt": 5 }
+        { "pan": 5 }
     ]
 }
 ```
