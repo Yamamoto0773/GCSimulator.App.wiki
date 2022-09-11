@@ -164,7 +164,7 @@ radius, end_angle, end_at, side_intervalのうち，2つが必要です．
     "start_at": "34:1/4",
     "end_at": "+ 3/1",
     "start_angle": 90,
-    "interval": "4/1",
+    "interval": "1/4",
     "amp_scale": 0.5,
     "forward": "vec(0, 0, 1)",
     "up": "vec(0, 1, 0)"
@@ -218,6 +218,7 @@ sin波と同じ
 # square波
 ```json
 {
+    "type": "square_wave",
     "start_at": "10:3/4",
     "start_vertex": 0,
     "amplitude": "1/4",
